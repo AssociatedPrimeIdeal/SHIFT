@@ -1,0 +1,17 @@
+demo_outputs/
+outputs/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+!data/
+!data/*.mat
+!data/*.json
