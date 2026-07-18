@@ -30,10 +30,8 @@ python shift.py --data-path data/invivo.mat --data-key registered_image --mask-k
 
 ## Bundled Demo Data
 
-- `data/invivo.mat`: full-frame registered Volunteer 1 BW2000 case from the paper Figure 2 (`128 x 128 x 230`, no spatial or temporal crop).
-- `data/phantom_varyfreq_clean.mat`: full-frame frequency-varying phantom (`150 x 150 x 240`, rotated 90 degrees clockwise and flipped horizontally, no spatial or temporal crop).
-
-The repository keeps the demo data small enough for reproducible examples and strips local path metadata from the public-facing manifest and loader outputs.
+- `data/invivo.mat`: registered Volunteer 1 BW2000 case.
+- `data/phantom_varyfreq_clean.mat`: frequency-varying phantom.
 
 ## License
 
