@@ -524,12 +524,6 @@ def functional_maps_from_components(
     vent_component = np.asarray(vent_component, dtype=np.float32).copy()
     perf_component = np.asarray(perf_component, dtype=np.float32).copy()
 
-    vent_vals = vent_component[mask] if mask is not None and mask.shape == vent_component.shape else vent_component
-    vent_vals = vent_vals[np.isfinite(vent_vals)]
-    vent_clip = _safe_percentile(vent_vals, clip_percentile, default=float(np.nanmax(vent_component) + 1e-8))
-    if np.isfinite(vent_clip) and vent_clip > 0.0:
-        vent_component = np.minimum(vent_component, vent_clip)
-
     vent_map = fractional_ventilation_map(dc_map, vent_component)
 
     perf_vals = perf_component[mask] if mask is not None and mask.shape == perf_component.shape else perf_component
